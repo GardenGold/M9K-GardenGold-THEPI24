@@ -1,0 +1,17 @@
+VertexLitGeneric
+{
+	$envmap "models\weapons\v_models\m82\chainnn"	
+	$detail "models\weapons\v_models\m82\huinya"
+	$envmapcontrast 3
+                $envmapsaturation 0
+	$detailblendmode 5
+Proxies
+{
+	TextureScroll
+	{
+	texturescrollvar $detailtexturetransform
+	texturescrollrate 0.04
+	texturescrollangle 10
+	}
+}
+}

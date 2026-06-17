@@ -1,0 +1,12 @@
+{	
+"$bumpmap" "models\weapons\v_models\hands\v_hands_normal"
+"$normalmapalphaenvmapmask" "1"
+	"$basetexture"	"models\weapons\v_models\hands\v_hands"
+	"$normalmapalphaenvmapmask" "1"
+"$phong" "1"
+"$phongexponent" "5"
+"$phongboost" "3"
+"$phongfresnelranges" "[.05 .5 5]"
+"$halflambert" "1"
+"$selfillum" "1"   
+}

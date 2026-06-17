@@ -1,0 +1,17 @@
+vertexlitgeneric
+{
+	$envmap "models\chromeda\da"
+
+proxies
+{
+	animatedtexture
+	{
+	animatedtexturevar $envmap
+	animatedtextureframenumvar $envmapframe
+	animatedtextureframerate 32
+	}
+}
+}
+
+
+

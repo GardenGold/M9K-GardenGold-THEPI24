@@ -1,0 +1,17 @@
+"UnlitGeneric"
+{
+	"$translucent" 1
+	"$basetexture" "models\chromeda\holo"
+	"$vertexcolor" 0
+	"$no_fullbright" 1
+"Proxies"
+{
+"AnimatedTexture"
+{
+    "animatedTextureVar" "$basetexture"                    
+    "animatedTextureFrameNumVar" "$frame"          
+    "animatedTextureFrameRate" "11"                            
+}
+}
+}
+

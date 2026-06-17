@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	$envmap "models\chromeda\sora"
+proxies
+{
+	animatedtexture
+	{
+	animatedtexturevar $envmap
+	animatedtextureframenumvar $envmapframe
+	animatedtextureframerate 32
+	}
+}
